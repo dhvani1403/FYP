@@ -1,12 +1,10 @@
-![AQInsight](assets/header.svg)
-
 <div align="center">
 
 **Weather, pollution, traffic, and wildfire context in one project.**
 
 Next.js · TypeScript · Prisma · SQLite · Python
 
-[Portfolio](https://harshil-prashant-shah.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harshilpshah/) · [Explore the code](#repository-guide)
+[Explore the code](#repository-guide)
 
 </div>
 
@@ -108,12 +106,6 @@ Notebook output cells were cleared and credential settings use environment varia
 ## Research
 
 [Read the associated paper or manuscript](https://drive.google.com/file/d/1jRA-Yd8acJ9VW4yiHOxIWP4FD1hm4xkA/view). This reference was supplied by the author; publisher or Drive access conditions may apply. The paper and this repository may represent different project stages.
-
-## About the author
-
-**Harshil Prashant Shah** · MS in Management Information Systems, Texas A&M University.
-
-[Portfolio](https://harshil-prashant-shah.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harshilpshah/) · [GitHub](https://github.com/harshilshah250504)
 
 ## Data and reuse
 
