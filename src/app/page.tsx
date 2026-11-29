@@ -6,6 +6,7 @@ import { ResultCard } from "@/components/ResultCard";
 import MapView from "@/components/MapView";
 import { SensorDataSection } from "@/components/SensorDataSection";
 import { CloudSensorSection } from "@/components/CloudSensorSection";
+import { Pm25ForecastCard } from "@/components/Pm25ForecastCard";
 import { Wind, BarChart3, Layers, TrendingUp, Download } from "lucide-react";
 import Link from "next/link";
 
@@ -145,6 +146,7 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div className="lg:col-span-2 space-y-6">
               <ResultCard data={result as Parameters<typeof ResultCard>[0]["data"]} />
+              {loc.lat != null && loc.lon != null && <Pm25ForecastCard lat={loc.lat} lon={loc.lon} />}
             </div>
             <div className="space-y-6">
               <div>
