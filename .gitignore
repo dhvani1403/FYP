@@ -7,3 +7,4 @@ prisma/**/*.db-journal
 .DS_Store
 *.log
 data/
+firmware/**/secrets.h

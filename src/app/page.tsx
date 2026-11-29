@@ -4,6 +4,8 @@ import { useState } from "react";
 import { SearchBar } from "@/components/SearchBar";
 import { ResultCard } from "@/components/ResultCard";
 import MapView from "@/components/MapView";
+import { SensorDataSection } from "@/components/SensorDataSection";
+import { CloudSensorSection } from "@/components/CloudSensorSection";
 import { Wind, BarChart3, Layers, TrendingUp, Download } from "lucide-react";
 import Link from "next/link";
 
@@ -89,6 +91,16 @@ export default function Home() {
 
       {/* Results */}
       <main className="flex-1 max-w-6xl w-full mx-auto px-6 pb-16">
+        {/* Live ESP32 sensor feed */}
+        <div className="mb-8">
+          <SensorDataSection />
+        </div>
+
+        {/* Sensor readings stored in / retrieved from the cloud */}
+        <div className="mb-8">
+          <CloudSensorSection />
+        </div>
+
         {/* Download CSV - Direct from UI */}
         <div className="mb-8 rounded-xl bg-[hsl(var(--card))] border border-[hsl(var(--border))] p-5">
           <h3 className="flex items-center gap-2 font-medium mb-3">

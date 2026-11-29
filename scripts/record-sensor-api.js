@@ -48,7 +48,8 @@ function pm25ToAqi(pm25) {
 
 async function fetchSensor() {
   try {
-    const res = await fetch(SENSOR_URL + (SENSOR_URL.endsWith("/") ? "" : "/"), {
+    // ESP32 firmware serves JSON at /data (the root "/" is its HTML dashboard)
+    const res = await fetch(SENSOR_URL.replace(/\/+$/, "") + "/data", {
       signal: AbortSignal.timeout(5000),
       headers: { Accept: "application/json" },
     });
@@ -67,7 +68,7 @@ async function fetchSensor() {
       pm25,
       temperature: get(obj.temperature ?? obj.temp ?? obj.Temperature),
       humidity: get(obj.humidity ?? obj.Humidity ?? obj.h),
-      gas: get(obj.gas ?? obj.Gas ?? obj.co2),
+      gas: get(obj.gas ?? obj.Gas ?? obj.co2 ?? obj.no2_mv),
       lat: get(obj.lat ?? obj.latitude),
       lon: get(obj.lon ?? obj.longitude),
     };
